@@ -22,7 +22,7 @@ compute markets<br>
 ﹂**Compute Trading Lead @ Jump Trading**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂reporting directly to the CIO<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂leading the compute trading division<br>
-&nbsp;&nbsp;&nbsp;&nbsp;﹂compute marketplace inbound: [amustafa@jumptrading.com](mailto:amustafa@jumptrading.com)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂compute marketplace inbound: [amustafa@jumptrading.com](mailto:compute@jumptrading.com)<br>
 ﹂**Founded [The Agentic Desk for Compute](https://itomarkets.com) (Itô, ALL17, acq.)**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂Fixed-rate GPU capacity, any cluster, any dates, with reserve options and hedges priced in
 
